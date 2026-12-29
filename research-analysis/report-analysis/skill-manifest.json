@@ -1,0 +1,15 @@
+{
+  "name": "report-analysis",
+  "version": "1.0.0",
+  "category": "research-analysis",
+  "entrypoint": "SKILL.md",
+  "sha256": "856babdd67fa53748543d8accabbdd7d7d60033fb49837186ca1a634de34ea46",
+  "validation": {
+    "behavior_tests": "passed",
+    "runtime_invocation_trace": "not_verified",
+    "platforms": [
+      "Cue"
+    ],
+    "notes": "Content-quality tests passed in fresh conversations; execution tracing was unavailable."
+  }
+}
